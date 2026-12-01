@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sarahamorimcosta.github.io/site-vertice-sarah-amorim/sitemap.xml
