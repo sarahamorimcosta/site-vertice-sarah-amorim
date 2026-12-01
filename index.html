@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Site Pronto para Transportadora | Sarah Amorim · Serra ES</title>
-<meta name="description" content="O site Vértice Cargas adaptado à marca da sua transportadora: R$ 2.490, pronto em 10 dias, com cotação no WhatsApp, área do embarcador e rastreamento.">
+<meta name="description" content="O site Vértice Cargas adaptado à marca da sua transportadora: R$ 3.200, pronto em 10 dias, com cotação no WhatsApp, área do embarcador e rastreamento.">
 <link rel="canonical" href="https://sarahamorimcosta.github.io/site-vertice-sarah-amorim/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0F2A44">
@@ -15,14 +15,14 @@
 <meta property="og:site_name" content="Sarah Amorim · Sites para Logística">
 <meta property="og:url" content="https://sarahamorimcosta.github.io/site-vertice-sarah-amorim/">
 <meta property="og:title" content="Este site pode ser da sua transportadora em 10 dias">
-<meta property="og:description" content="O modelo Vértice Cargas com a sua marca, cores e textos. R$ 2.490, pronto em 10 dias.">
+<meta property="og:description" content="O modelo Vértice Cargas com a sua marca, cores e textos. R$ 3.200, pronto em 10 dias.">
 <meta property="og:image" content="https://sarahamorimcosta.github.io/site-vertice-sarah-amorim/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Tela do site Vértice Cargas: título “Do porto à sua doca” sobre um cenário 3D com galpão, estrada e caminhões">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Este site pode ser da sua transportadora em 10 dias">
-<meta name="twitter:description" content="O modelo Vértice Cargas com a sua marca, cores e textos. R$ 2.490, pronto em 10 dias.">
+<meta name="twitter:description" content="O modelo Vértice Cargas com a sua marca, cores e textos. R$ 3.200, pronto em 10 dias.">
 <meta name="twitter:image" content="https://sarahamorimcosta.github.io/site-vertice-sarah-amorim/og-image.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,7 +53,7 @@
       },
       "offers": {
         "@type": "Offer",
-        "price": "2490",
+        "price": "3200",
         "priceCurrency": "BRL",
         "availability": "https://schema.org/InStock",
         "url": "https://sarahamorimcosta.github.io/site-vertice-sarah-amorim/"
@@ -63,7 +63,7 @@
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "O site fica com a minha cara ou igual ao Vértice?", "acceptedAnswer": { "@type": "Answer", "text": "Fica com a sua cara. A estrutura e o movimento são os do Vértice, mas o logo, as cores, as fotos, os textos, os serviços e as rotas são os da sua transportadora." } },
-        { "@type": "Question", "name": "Preciso ter domínio?", "acceptedAnswer": { "@type": "Answer", "text": "Não. Se ainda não tiver, eu ajudo a registrar no registro.br em nome da sua empresa. O valor do domínio, cerca de R$ 40 por ano, é pago direto ao registro.br." } },
+        { "@type": "Question", "name": "Preciso ter domínio?", "acceptedAnswer": { "@type": "Answer", "text": "Não. Se ainda não tiver, eu cuido do registro no registro.br em nome da sua empresa e deixo tudo configurado." } },
         { "@type": "Question", "name": "Posso alterar depois?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Na aprovação você pede os ajustes que quiser. Depois que o site está no ar, as alterações entram na manutenção opcional de R$ 190 por mês ou são orçadas à parte." } },
         { "@type": "Question", "name": "Em quanto tempo fica pronto?", "acceptedAnswer": { "@type": "Answer", "text": "Em 10 dias, contados a partir do recebimento do logo, das cores, das fotos e das informações da empresa." } },
         { "@type": "Question", "name": "Como é o pagamento?", "acceptedAnswer": { "@type": "Answer", "text": "50% na aprovação e 50% na entrega, ou em até 3x no cartão." } }
@@ -135,8 +135,18 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;letter-spacin
 .hero h1{font-size:clamp(36px,3.8vw,56px);margin:10px auto 0;max-width:1120px}
 .hero h1 em{font-style:italic;color:var(--areia);font-weight:500}
 
+
+/* Destaque: site em tempo real */
+.live{display:inline-flex;align-items:center;gap:14px;margin-top:22px;min-height:58px;padding:8px 26px 8px 8px;border-radius:999px;background:var(--champ);color:var(--noite);font:600 17px/1.2 var(--sans);box-shadow:0 0 0 0 rgba(184,149,95,.55);animation:ring 2.4s ease-out infinite;transition:transform .25s}
+.live:hover{transform:translateY(-2px)}
+.live svg{width:20px;height:20px;flex:none}
+.live-tag{display:inline-flex;align-items:center;gap:8px;background:var(--noite);color:var(--marfim);border-radius:999px;padding:10px 14px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;flex:none}
+.live .dot{width:8px;height:8px;border-radius:50%;background:#5BD08A;animation:blink 1.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(184,149,95,.5)}70%,100%{box-shadow:0 0 0 16px rgba(184,149,95,0)}}
+.live-note{font-size:14px;color:rgba(246,243,238,.66);margin-top:12px}
 /* Notebook */
-.laptop{--w:min(1120px, 100%, calc((100svh - 318px) * 1.6));width:var(--w);margin:24px auto 0;position:relative}
+.laptop{--w:min(1120px, 100%, calc((100svh - 420px) * 1.6));width:var(--w);margin:24px auto 0;position:relative}
 .screen{background:#05101C;border:1px solid rgba(232,217,191,.16);border-radius:18px 18px 6px 6px;padding:2.2% 2.2% 2.6%;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
 .screen::before{content:"";display:block;width:6px;height:6px;border-radius:50%;background:#22395A;margin:-1.4% auto .9%}
 .vid{position:relative;aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:#0B1828 url(assets/capa.jpg) center/cover}
@@ -289,6 +299,9 @@ body.order-open .wa-float{opacity:0;pointer-events:none}
   .nav .btn{padding:0 16px;font-size:13px}
   .hero{padding-top:92px}
   .hero h1{font-size:37px}
+  .live{font-size:15px;gap:10px;padding:6px 16px 6px 6px;min-height:54px;max-width:100%;text-align:left}
+  .live-tag{padding:9px 11px;font-size:10px}
+  .live-note{font-size:13px;padding:0 8px}
   .play-toggle{width:36px;height:36px;bottom:6px;right:calc(6% + 4px)}
   .laptop{width:auto;margin:22px -16px 0}
   .screen{border-radius:0;border-left:0;border-right:0;padding:5px 0 6px}
@@ -340,6 +353,12 @@ body.order-open .wa-float{opacity:0;pointer-events:none}
       <div class="hero-top">
         <span class="eyebrow">Site pronto para transportadora</span>
         <h1 id="titulo">Este site pode ser da sua transportadora <em>em 10 dias</em></h1>
+        <a class="live" href="https://sarahamorimcosta.github.io/vertice-cargas/" target="_blank" rel="noopener">
+          <span class="live-tag"><span class="dot" aria-hidden="true"></span>No ar</span>
+          <span class="live-txt">Ver o site funcionando em tempo real</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+        <p class="live-note">Abra, role a página e veja com os próprios olhos o que a sua transportadora vai ter.</p>
       </div>
 
       <div class="laptop">
@@ -359,11 +378,10 @@ body.order-open .wa-float{opacity:0;pointer-events:none}
       </div>
 
       <div class="pricebar">
-        <p><b>R$ 2.490</b><span class="sep">·</span>pronto em 10 dias<span class="sep">·</span>com a sua marca</p>
+        <p><b>R$ 3.200</b><span class="sep">·</span>pronto em 10 dias<span class="sep">·</span>com a sua marca</p>
         <button type="button" class="btn btn-champ" data-order>Quero este site</button>
       </div>
       <div class="hero-sub">
-        <a href="https://sarahamorimcosta.github.io/vertice-cargas/" target="_blank" rel="noopener">Ver o site funcionando ↗</a>
         <a href="#recebe">Ver o que está incluso</a>
       </div>
     </div>
@@ -387,7 +405,7 @@ body.order-open .wa-float{opacity:0;pointer-events:none}
       </ul>
       <div class="see-band reveal">
         <p>Quer ver de perto antes de decidir? O Vértice está no ar e pode ser navegado como um site real.</p>
-        <a class="btn btn-champ" href="https://sarahamorimcosta.github.io/vertice-cargas/" target="_blank" rel="noopener">Ver o site funcionando<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        <a class="btn btn-champ" href="https://sarahamorimcosta.github.io/vertice-cargas/" target="_blank" rel="noopener">Ver o site funcionando em tempo real<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
       </div>
     </div>
   </section>
@@ -436,7 +454,7 @@ body.order-open .wa-float{opacity:0;pointer-events:none}
       <div class="invest">
         <div class="inv-main reveal">
           <span class="eyebrow">Site Vértice com a sua marca</span>
-          <div class="inv-price"><small>R$</small>2.490</div>
+          <div class="inv-price"><small>R$</small>3.200</div>
           <ul>
             <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>50% na aprovação e 50% na entrega</li>
             <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Ou em até 3x no cartão</li>
@@ -454,7 +472,6 @@ body.order-open .wa-float{opacity:0;pointer-events:none}
             <h3>O que não está incluso</h3>
             <ul>
               <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>Fotografia profissional. Uso as fotos que você enviar.</li>
-              <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>Valor do domínio, cerca de R$ 40 por ano, pago direto ao registro.br.</li>
             </ul>
           </div>
         </div>
@@ -470,7 +487,7 @@ body.order-open .wa-float{opacity:0;pointer-events:none}
       </div>
       <div class="faq reveal">
         <details><summary>Fica com a minha cara ou igual ao Vértice?</summary><p>Fica com a sua cara. A estrutura e o movimento são os do Vértice, mas o logo, as cores, as fotos, os textos, os serviços e as rotas são os da sua transportadora. Quem visitar vai ver a sua empresa, não um modelo.</p></details>
-        <details><summary>Preciso ter domínio?</summary><p>Não. Se ainda não tiver, eu ajudo a registrar no registro.br em nome da sua empresa. O valor do domínio, cerca de R$ 40 por ano, é pago direto ao registro.br.</p></details>
+        <details><summary>Preciso ter domínio?</summary><p>Não. Se ainda não tiver, eu cuido do registro no registro.br em nome da sua empresa e deixo tudo configurado.</p></details>
         <details><summary>Posso alterar depois?</summary><p>Sim. Na aprovação você pede os ajustes que quiser. Depois que o site está no ar, as alterações entram na manutenção opcional de R$ 190 por mês ou são orçadas à parte.</p></details>
         <details><summary>Em quanto tempo fica pronto?</summary><p>Em 10 dias, contados a partir do recebimento do logo, das cores, das fotos e das informações da empresa.</p></details>
         <details><summary>Como é o pagamento?</summary><p>50% na aprovação e 50% na entrega, ou em até 3x no cartão.</p></details>
@@ -481,10 +498,10 @@ body.order-open .wa-float{opacity:0;pointer-events:none}
   <section class="cta" aria-labelledby="cta-t">
     <div class="wrap reveal">
       <h2 id="cta-t">O próximo site no ar pode ser o da sua transportadora</h2>
-      <p>R$ 2.490, pronto em 10 dias e com a sua marca do topo ao rodapé.</p>
+      <p>R$ 3.200, pronto em 10 dias e com a sua marca do topo ao rodapé.</p>
       <div class="row">
         <button type="button" class="btn btn-navy" data-order style="background:var(--marinho);color:var(--marfim)">Quero este site</button>
-        <a class="btn btn-line" href="https://sarahamorimcosta.github.io/vertice-cargas/" target="_blank" rel="noopener">Ver o site funcionando</a>
+        <a class="btn btn-line" href="https://sarahamorimcosta.github.io/vertice-cargas/" target="_blank" rel="noopener">Ver o site funcionando em tempo real</a>
       </div>
     </div>
   </section>
@@ -581,7 +598,7 @@ body.order-open .wa-float{opacity:0;pointer-events:none}
   let userPaused = reduce.matches, sawPlay = false, onScreen = true;
   const setBtn = playing => { toggle.setAttribute("aria-pressed", playing ? "true" : "false"); toggle.setAttribute("aria-label", playing ? "Pausar vídeo" : "Tocar vídeo"); };
   const tryPlay = () => { if (!userPaused && onScreen) { const p = video.play(); if (p) p.catch(() => setBtn(false)); } };
-  video.addEventListener("playing", () => { setBtn(true); if (!sawPlay) { sawPlay = true; track("ViewContent", { content_name: "Site Vértice Cargas", content_type: "product", value: 2490, currency: "BRL" }); } });
+  video.addEventListener("playing", () => { setBtn(true); if (!sawPlay) { sawPlay = true; track("ViewContent", { content_name: "Site Vértice Cargas", content_type: "product", value: 3200, currency: "BRL" }); } });
   video.addEventListener("pause", () => setBtn(false));
   toggle.addEventListener("click", () => { if (video.paused) { userPaused = false; onScreen = true; video.play(); } else { userPaused = true; video.pause(); } });
   reduce.addEventListener?.("change", e => { if (e.matches) { userPaused = true; video.pause(); } });
@@ -620,8 +637,8 @@ body.order-open .wa-float{opacity:0;pointer-events:none}
     e.preventDefault();
     const ok = rules.map(check);
     if (ok.includes(false)) { rules[ok.indexOf(false)][0].focus(); return; }
-    const msg = `Olá, Sarah! Sou da ${fE.value.trim()}, de ${fC.value.trim()}. Vi o site Vértice e quero ele para a minha transportadora por R$ 2.490. Como seguimos?`;
-    track("Contact", { content_name: "Site Vértice Cargas", value: 2490, currency: "BRL" });
+    const msg = `Olá, Sarah! Sou da ${fE.value.trim()}, de ${fC.value.trim()}. Vi o site Vértice e quero ele para a minha transportadora por R$ 3.200. Como seguimos?`;
+    track("Contact", { content_name: "Site Vértice Cargas", value: 3200, currency: "BRL" });
     window.open(wa(msg), "_blank", "noopener");
   });
   document.getElementById("waFloat").addEventListener("click", () => track("Contact", { content_name: "WhatsApp flutuante" }));
